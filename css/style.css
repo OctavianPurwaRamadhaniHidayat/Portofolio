@@ -184,9 +184,11 @@ a { color: inherit; }
 .project-visual { position: relative; display: grid; overflow: hidden; place-items: center; }
 .project-image { display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; }
 .project-image-document { padding: 0.2rem; background: #f7ece8; }
+.project-image-cover { padding: 0.25rem; background: #d4e8ee; }
 .visual-damkar { background: #dce4d6; }
 .visual-kantin { background: #ead9d3; }
 .visual-product { background: #ded9d2; }
+.visual-attendance { background: #d4e8ee; }
 .visual-label { position: absolute; right: 0.8rem; bottom: 0.75rem; padding: 0.28rem 0.48rem; border: 1px solid rgba(42, 37, 40, 0.08); border-radius: 99px; background: rgba(255, 253, 251, 0.9); color: rgba(42, 37, 40, 0.72); font-size: 0.52rem; letter-spacing: 0.1em; }
 .project-info { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; margin-top: -1rem; padding: clamp(1.25rem, 2.5vw, 2rem); border-top: 1px solid rgba(239, 233, 229, 0.8); border-radius: 18px 18px 0 0; background: linear-gradient(145deg, rgba(239, 233, 229, 0.76), rgba(239, 233, 229, 0.58)); color: var(--ink); -webkit-backdrop-filter: blur(22px) saturate(145%); backdrop-filter: blur(22px) saturate(145%); box-shadow: inset 0 1px 0 rgba(239, 233, 229, 0.36); }
 .project-topline { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 1rem; color: var(--wine); font-size: 0.61rem; letter-spacing: 0.11em; }
@@ -268,6 +270,7 @@ body.drawer-open { overflow: hidden; overscroll-behavior: none; }
 .drawer-visual { position: relative; overflow: hidden; margin: 0 0 1.65rem; border: 1px solid var(--line); border-radius: 16px; background: var(--paper-deep); aspect-ratio: 16 / 10; }
 .drawer-visual img { display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; }
 .drawer-visual.is-document img { padding: 0.5rem; background: #f7ece8; }
+.drawer-visual.is-attendance img { padding: 0.45rem; background: #d4e8ee; }
 .drawer-visual figcaption { position: absolute; right: 0.85rem; bottom: 0.8rem; padding: 0.3rem 0.6rem; border: 1px solid rgba(42, 37, 40, 0.08); border-radius: 999px; background: rgba(255, 253, 251, 0.92); color: rgba(42, 37, 40, 0.76); font-size: 0.58rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
 .drawer-title { margin: 0; color: var(--ink); font-family: var(--font-display); font-size: clamp(1.9rem, 3.6vw, 2.6rem); font-weight: 500; letter-spacing: -0.035em; line-height: 1.15; }
 .drawer-lead { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.98rem; line-height: 1.68; }

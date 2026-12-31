@@ -359,6 +359,10 @@ const uiTranslations = {
     "card.kantinqWeb.title": "KantinQ — web app & product management",
     "card.kantinqWeb.desc": "Proyek Semester 4 membangun sistem web KantinQ langsung dengan Laravel dalam alur Agile/Scrum. Sebagai Product Owner & Developer, saya menyusun PRD, Impact Map, Product Backlog, serta fitur katalog dan pencarian menu.",
     "card.kantinqWeb.prd": "Lihat PRD",
+    "card.attendance.title": "Smart Attendance Card",
+    "card.attendance.desc": "Sebagai Project Manager yang memimpin 30 mahasiswa pada proyek Semester 1 Pengantar PSTI, saya mengelola perencanaan, struktur tim, dan anggaran alat peraga presensi RFID terintegrasi LCD, buzzer, dan Google Spreadsheet.",
+    "card.attendance.stack1": "Project Management",
+    "card.attendance.proposal": "Lihat proposal",
     "skills.title": "Keahlian yang saling melengkapi.",
     "skills.web.desc": "Membangun aplikasi web dan menghubungkan antarmuka dengan kebutuhan sistem.",
     "skills.uiux.desc": "Mengolah riset dan alur pengguna menjadi antarmuka yang mudah dipahami.",
@@ -423,6 +427,10 @@ const uiTranslations = {
     "card.kantinqWeb.title": "KantinQ — web app & product management",
     "card.kantinqWeb.desc": "Semester 4 project building the KantinQ web system directly in Laravel using Agile/Scrum. As Product Owner & Developer, I produced the PRD, Impact Map, Product Backlog, plus catalog and menu search features.",
     "card.kantinqWeb.prd": "View PRD",
+    "card.attendance.title": "Smart Attendance Card",
+    "card.attendance.desc": "As Project Manager leading 30 students in our Semester 1 Intro to PSTI project, I coordinated planning, team structure, and budgeting for an RFID attendance prototype integrated with LCD, buzzer, and Google Sheets.",
+    "card.attendance.stack1": "Project Management",
+    "card.attendance.proposal": "View proposal",
     "skills.title": "Complementary skill sets.",
     "skills.web.desc": "Building web applications and connecting clean interfaces with system requirements.",
     "skills.uiux.desc": "Turning user research and flows into clear, approachable interfaces.",
@@ -752,6 +760,97 @@ const projectDetails = [
         stack: ["Laravel", "Agile / Scrum", "Product Discovery", "PRD"]
       }
     }
+  },
+  {
+    id: "smart-attendance",
+    number: "04",
+    tag: "PROJECT MANAGEMENT & IOT",
+    image: "assets/images/smart-attendance-card-cover.jpg",
+    imageAlt: "Sampul proposal proyek alat peraga Smart Attendance Card PSTI",
+    imageLabel: "PSTI 1B · SMART HARDWARE",
+    isDocument: true,
+    visualClass: "is-attendance",
+    links: [
+      { idLabel: "Lihat Proposal (PDF)", enLabel: "View Proposal (PDF)", url: "assets/docs/proposal-smart-attendance-card.pdf", primary: true }
+    ],
+    i18n: {
+      id: {
+        title: "Smart Attendance Card",
+        shortTitle: "Smart Attendance",
+        summary: "Alat peraga presensi berbasis kartu RFID untuk lingkungan perkuliahan maupun organisasi pada mata kuliah Pengantar PSTI Semester 1. Saya berperan sebagai Project Manager (Ketua) yang memimpin 30 mahasiswa PSTI 1B dari tahap perencanaan hingga evaluasi.",
+        meta: [
+          { label: "Peran", value: "Project Manager / Ketua (Penanggung Jawab)" },
+          { label: "Konteks", value: "Pengantar PSTI · Semester 1 (Okt–Des 2024)" },
+          { label: "Tim & Skala", value: "30 mahasiswa PSTI 1B (BYTEFORCE)" },
+          { label: "Keluaran", value: "Alat peraga RFID & proposal dokumentasi" }
+        ],
+        background: "Presensi manual menggunakan kertas cetak di perkuliahan menimbulkan antrian panjang karena mahasiswa perlu mencari nama dan tanda tangan satu per satu, memakan waktu administrasi lebih lama, serta rawan manipulasi data seperti titip absen. Smart Attendance Card hadir sebagai solusi praktis agar presensi cukup dilakukan dengan menempelkan kartu.",
+        process: [
+          "Memimpin rapat perencanaan awal bersama seluruh tim untuk menyepakati konsep produk dengan mempertimbangkan tingkat kesulitan program dan anggaran.",
+          "Menyusun struktur kepengurusan untuk 30 anggota (Sekretaris, Bendahara, Tim Lapangan, Tim Logistik, serta Tim Dokumentasi dan Desain) dan mengarahkan pembagian tugas tiap divisi.",
+          "Mengelola transparansi perencanaan anggaran sebesar Rp 183.000 (sumber dana iuran kelas) serta menyusun jadwal pengerjaan selama 8 minggu (28 Oktober hingga 23 Desember 2024).",
+          "Mengawal tahap produksi perakitan komponen, pemrograman Arduino IDE dan Google Apps Script, pelaporan progres ke dosen pengampu, hingga evaluasi perbaikan wiring."
+        ],
+        highlights: [
+          {
+            title: "Presensi Kartu RFID",
+            desc: "Mahasiswa cukup menempelkan kartu RFID ke sensor RC522 yang terhubung ke mikrokontroler tanpa perlu antre mencari nama di lembar kertas."
+          },
+          {
+            title: "Indikator Buzzer & LCD I2C",
+            desc: "Alat mengeluarkan bunyi bip dari buzzer dan menampilkan nama pemilik kartu di layar LCD sebagai konfirmasi kehadiran langsung."
+          },
+          {
+            title: "Integrasi Google Spreadsheet",
+            desc: "Terhubung lewat Google Apps Script sehingga data nama, NIM, fakultas, program studi, dan jenis kelamin otomatis tercatat ke Spreadsheet."
+          },
+          {
+            title: "Koordinasi 30 Anggota & Pelindung Akrilik",
+            desc: "Menggabungkan manajemen tim lintas divisi, penjadwalan mingguan, perakitan komponen dengan casing akrilik, serta penyusunan laporan lengkap."
+          }
+        ],
+        outcome: "Alat berhasil mengenali kartu terdaftar, berbunyi bip, menampilkan identitas di layar LCD, dan mengirim data ke Spreadsheet. Saat uji coba sempat muncul kendala kenaikan suhu dan daya akibat 2 kabel kurang tepat jalur, yang berhasil diselesaikan melalui pengecekan wiring dan penyesuaian pin voltase. Proyek ini juga memberi pelajaran berharga soal penjadwalan tegas, komunikasi 30 anggota, serta ide pengembangan lanjutan untuk menolak kartu yang belum terdaftar.",
+        stack: ["Project Management", "Leadership", "RFID & Arduino", "Google Apps Script"]
+      },
+      en: {
+        title: "Smart Attendance Card",
+        shortTitle: "Smart Attendance",
+        summary: "An RFID-based attendance prototype built for lectures and campus organizations during our Semester 1 Intro to PSTI course. I served as Project Manager (Team Lead) coordinating 30 students in PSTI 1B from planning through evaluation.",
+        meta: [
+          { label: "Role", value: "Project Manager / Team Lead" },
+          { label: "Context", value: "Intro to PSTI · Semester 1 (Oct–Dec 2024)" },
+          { label: "Team & Scope", value: "30 students, PSTI 1B (BYTEFORCE)" },
+          { label: "Deliverables", value: "RFID prototype & full proposal report" }
+        ],
+        background: "Paper-based lecture attendance often causes long queues as students search for their names and sign manually, slows down administration, and leaves room for attendance proxy issues. Smart Attendance Card simplifies the process to a single card tap.",
+        process: [
+          "Led initial planning meetings with the full team to agree on the product concept, balancing programming complexity and equipment costs.",
+          "Built the organizational structure for 30 members (Secretaries, Treasurers, Field Team, Logistics, and Documentation & Design) and aligned responsibilities across divisions.",
+          "Managed transparent budgeting of IDR 183,000 funded by class contributions and tracked an 8-week timeline (October 28 to December 23, 2024).",
+          "Supervised component assembly, Arduino IDE and Google Apps Script programming, progress reporting to the lecturer, and wiring troubleshooting."
+        ],
+        highlights: [
+          {
+            title: "RFID Card Attendance",
+            desc: "Students simply tap an RFID card on the RC522 reader connected to the microcontroller instead of queuing to sign paper sheets."
+          },
+          {
+            title: "Buzzer & LCD I2C Feedback",
+            desc: "Emits a confirmation beep and displays the cardholder's name on the LCD screen as immediate verification."
+          },
+          {
+            title: "Google Sheets Integration",
+            desc: "Connected via Google Apps Script to automatically record name, student ID, faculty, major, and gender into a spreadsheet."
+          },
+          {
+            title: "30-Member Coordination & Acrylic Casing",
+            desc: "Combined cross-division leadership, weekly scheduling, acrylic-enclosed hardware assembly, and complete project documentation."
+          }
+        ],
+        outcome: "The prototype successfully read registered cards, sounded confirmation beeps, displayed student details on the LCD, and logged entries to Google Sheets. Overheating and low-power issues caused by 2 misplaced jumper wires were resolved through full wiring checks and voltage pin adjustments. The experience strengthened my leadership in scheduling, team communication, and scoping future improvements like rejecting unregistered cards.",
+        stack: ["Project Management", "Leadership", "RFID & Arduino", "Google Apps Script"]
+      }
+    }
   }
 ];
 
@@ -841,7 +940,7 @@ const renderProjectDrawer = (project) => {
   ` : (content.linkNote ? `<p class="drawer-note">${escapeHtml(content.linkNote)}</p>` : "");
 
   drawerBody.innerHTML = `
-    <figure class="drawer-visual${project.isDocument ? " is-document" : ""}">
+    <figure class="drawer-visual${project.isDocument ? " is-document" : ""}${project.visualClass ? ` ${escapeHtml(project.visualClass)}` : ""}">
       <img src="${escapeHtml(project.image)}" alt="${escapeHtml(project.imageAlt)}" />
       <figcaption>${escapeHtml(project.imageLabel)}</figcaption>
     </figure>
